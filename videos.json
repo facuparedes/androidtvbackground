@@ -1,9 +1,9 @@
 [
     {
         "location": "TMDB",
-        "title": "Los Juegos del Hambre: Amanecer en la cosecha",
+        "title": "Los juegos del hambre: Amanecer en la cosecha",
         "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Los_Juegos_del_Hambre__Amanecer_en_la_cosecha.jpg",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Los_juegos_del_hambre__Amanecer_en_la_cosecha.jpg",
         "url_1080p": null,
         "url_4k": null,
         "url_1080p_hdr": null,
@@ -37,27 +37,9 @@
     },
     {
         "location": "TMDB",
-        "title": "Hermanastras",
+        "title": "Hechizo: Bienvenidos a Hexe",
         "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Hermanastras.jpg",
-        "url_1080p": null,
-        "url_4k": null,
-        "url_1080p_hdr": null,
-        "url_4k_hdr": null,
-        "streamingUrls": {
-            "Netflix": "nflx://search?query=Hermanastras",
-            "Disney+": null,
-            "Prime Video": null,
-            "HBO Max": null,
-            "Apple TV+": null,
-            "Paramount+": null
-        }
-    },
-    {
-        "location": "TMDB",
-        "title": "The Beast",
-        "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/The_Beast.jpg",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Hechizo__Bienvenidos_a_Hexe.jpg",
         "url_1080p": null,
         "url_4k": null,
         "url_1080p_hdr": null,
@@ -73,27 +55,9 @@
     },
     {
         "location": "TMDB",
-        "title": "Guardaespaldas por navidad",
+        "title": "Street Fighter",
         "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Guardaespaldas_por_navidad.jpg",
-        "url_1080p": null,
-        "url_4k": null,
-        "url_1080p_hdr": null,
-        "url_4k_hdr": null,
-        "streamingUrls": {
-            "Netflix": "nflx://search?query=Guardaespaldas+por+navidad",
-            "Disney+": null,
-            "Prime Video": null,
-            "HBO Max": null,
-            "Apple TV+": null,
-            "Paramount+": null
-        }
-    },
-    {
-        "location": "TMDB",
-        "title": "Spider-Man: Brand New Day",
-        "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Spider-Man__Brand_New_Day.jpg",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Street_Fighter.jpg",
         "url_1080p": null,
         "url_4k": null,
         "url_1080p_hdr": null,
@@ -109,9 +73,9 @@
     },
     {
         "location": "TMDB",
-        "title": "Godzilla Minus Zero",
+        "title": "Clayface",
         "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Godzilla_Minus_Zero.jpg",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Clayface.jpg",
         "url_1080p": null,
         "url_4k": null,
         "url_1080p_hdr": null,
@@ -127,17 +91,17 @@
     },
     {
         "location": "TMDB",
-        "title": "Madden",
+        "title": "Mosquito Bowl: Un partido en plena guerra",
         "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Madden.jpg",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Mosquito_Bowl__Un_partido_en_plena_guerra.jpg",
         "url_1080p": null,
         "url_4k": null,
         "url_1080p_hdr": null,
         "url_4k_hdr": null,
         "streamingUrls": {
-            "Netflix": null,
+            "Netflix": "nflx://search?query=Mosquito+Bowl%3A+Un+partido+en+plena+guerra",
             "Disney+": null,
-            "Prime Video": "https://www.amazon.com/gp/video/search?phrase=Madden",
+            "Prime Video": null,
             "HBO Max": null,
             "Apple TV+": null,
             "Paramount+": null
@@ -145,9 +109,9 @@
     },
     {
         "location": "TMDB",
-        "title": "Resident Evil",
+        "title": "Puedes verlo todo",
         "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Resident_Evil.jpg",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Puedes_verlo_todo.jpg",
         "url_1080p": null,
         "url_4k": null,
         "url_1080p_hdr": null,
@@ -163,9 +127,9 @@
     },
     {
         "location": "TMDB",
-        "title": "Perfectos mentirosos",
+        "title": "El camino del pequeño guerrero",
         "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Perfectos_mentirosos.jpg",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/El_camino_del_pequeño_guerrero.jpg",
         "url_1080p": null,
         "url_4k": null,
         "url_1080p_hdr": null,
@@ -173,7 +137,43 @@
         "streamingUrls": {
             "Netflix": null,
             "Disney+": null,
-            "Prime Video": "https://www.amazon.com/gp/video/search?phrase=Perfectos+mentirosos",
+            "Prime Video": "https://www.amazon.com/gp/video/search?phrase=El+camino+del+peque%C3%B1o+guerrero",
+            "HBO Max": null,
+            "Apple TV+": "https://tv.apple.com/search?term=El+camino+del+peque%C3%B1o+guerrero",
+            "Paramount+": null
+        }
+    },
+    {
+        "location": "TMDB",
+        "title": "Quasimodo, el alma de París",
+        "author": "TMDB",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Quasimodo__el_alma_de_París.jpg",
+        "url_1080p": null,
+        "url_4k": null,
+        "url_1080p_hdr": null,
+        "url_4k_hdr": null,
+        "streamingUrls": {
+            "Netflix": "nflx://search?query=Quasimodo%2C+el+alma+de+Par%C3%ADs",
+            "Disney+": null,
+            "Prime Video": null,
+            "HBO Max": null,
+            "Apple TV+": null,
+            "Paramount+": null
+        }
+    },
+    {
+        "location": "TMDB",
+        "title": "El precio de la red",
+        "author": "TMDB",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/El_precio_de_la_red.jpg",
+        "url_1080p": null,
+        "url_4k": null,
+        "url_1080p_hdr": null,
+        "url_4k_hdr": null,
+        "streamingUrls": {
+            "Netflix": null,
+            "Disney+": null,
+            "Prime Video": null,
             "HBO Max": null,
             "Apple TV+": null,
             "Paramount+": null
@@ -199,6 +199,24 @@
     },
     {
         "location": "TMDB",
+        "title": "Blade Runner 2099",
+        "author": "TMDB",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Blade_Runner_2099.jpg",
+        "url_1080p": null,
+        "url_4k": null,
+        "url_1080p_hdr": null,
+        "url_4k_hdr": null,
+        "streamingUrls": {
+            "Netflix": null,
+            "Disney+": null,
+            "Prime Video": "https://www.amazon.com/gp/video/search?phrase=Blade+Runner+2099",
+            "HBO Max": null,
+            "Apple TV+": null,
+            "Paramount+": null
+        }
+    },
+    {
+        "location": "TMDB",
         "title": "El cuerpo",
         "author": "TMDB",
         "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/El_cuerpo.jpg",
@@ -208,6 +226,42 @@
         "url_4k_hdr": null,
         "streamingUrls": {
             "Netflix": "nflx://search?query=El+cuerpo",
+            "Disney+": null,
+            "Prime Video": null,
+            "HBO Max": null,
+            "Apple TV+": null,
+            "Paramount+": null
+        }
+    },
+    {
+        "location": "TMDB",
+        "title": "Dexter: Resurrección",
+        "author": "TMDB",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Dexter__Resurrección.jpg",
+        "url_1080p": null,
+        "url_4k": null,
+        "url_1080p_hdr": null,
+        "url_4k_hdr": null,
+        "streamingUrls": {
+            "Netflix": null,
+            "Disney+": null,
+            "Prime Video": "https://www.amazon.com/gp/video/search?phrase=Dexter%3A+Resurrecci%C3%B3n",
+            "HBO Max": null,
+            "Apple TV+": "https://tv.apple.com/search?term=Dexter%3A+Resurrecci%C3%B3n",
+            "Paramount+": "paramountplus://search?query=Dexter%3A+Resurrecci%C3%B3n"
+        }
+    },
+    {
+        "location": "TMDB",
+        "title": "Las esposas cazadoras",
+        "author": "TMDB",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Las_esposas_cazadoras.jpg",
+        "url_1080p": null,
+        "url_4k": null,
+        "url_1080p_hdr": null,
+        "url_4k_hdr": null,
+        "streamingUrls": {
+            "Netflix": "nflx://search?query=Las+esposas+cazadoras",
             "Disney+": null,
             "Prime Video": null,
             "HBO Max": null,
@@ -231,24 +285,6 @@
             "HBO Max": null,
             "Apple TV+": "https://tv.apple.com/search?term=Tierra+de+mafiosos",
             "Paramount+": "paramountplus://search?query=Tierra+de+mafiosos"
-        }
-    },
-    {
-        "location": "TMDB",
-        "title": "El camino azul",
-        "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/El_camino_azul.jpg",
-        "url_1080p": null,
-        "url_4k": null,
-        "url_1080p_hdr": null,
-        "url_4k_hdr": null,
-        "streamingUrls": {
-            "Netflix": "nflx://search?query=El+camino+azul",
-            "Disney+": null,
-            "Prime Video": null,
-            "HBO Max": null,
-            "Apple TV+": null,
-            "Paramount+": null
         }
     },
     {
@@ -289,60 +325,6 @@
     },
     {
         "location": "TMDB",
-        "title": "12 12 12",
-        "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/12_12_12.jpg",
-        "url_1080p": null,
-        "url_4k": null,
-        "url_1080p_hdr": null,
-        "url_4k_hdr": null,
-        "streamingUrls": {
-            "Netflix": null,
-            "Disney+": null,
-            "Prime Video": "https://www.amazon.com/gp/video/search?phrase=12+12+12",
-            "HBO Max": null,
-            "Apple TV+": "https://tv.apple.com/search?term=12+12+12",
-            "Paramount+": null
-        }
-    },
-    {
-        "location": "TMDB",
-        "title": "Dexter: Resurrección",
-        "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Dexter__Resurrección.jpg",
-        "url_1080p": null,
-        "url_4k": null,
-        "url_1080p_hdr": null,
-        "url_4k_hdr": null,
-        "streamingUrls": {
-            "Netflix": null,
-            "Disney+": null,
-            "Prime Video": "https://www.amazon.com/gp/video/search?phrase=Dexter%3A+Resurrecci%C3%B3n",
-            "HBO Max": null,
-            "Apple TV+": "https://tv.apple.com/search?term=Dexter%3A+Resurrecci%C3%B3n",
-            "Paramount+": "paramountplus://search?query=Dexter%3A+Resurrecci%C3%B3n"
-        }
-    },
-    {
-        "location": "TMDB",
-        "title": "Los altruistas",
-        "author": "TMDB",
-        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/Los_altruistas.jpg",
-        "url_1080p": null,
-        "url_4k": null,
-        "url_1080p_hdr": null,
-        "url_4k_hdr": null,
-        "streamingUrls": {
-            "Netflix": "nflx://search?query=Los+altruistas",
-            "Disney+": null,
-            "Prime Video": null,
-            "HBO Max": null,
-            "Apple TV+": null,
-            "Paramount+": null
-        }
-    },
-    {
-        "location": "TMDB",
         "title": "La emperatriz divorciada",
         "author": "TMDB",
         "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/La_emperatriz_divorciada.jpg",
@@ -353,6 +335,24 @@
         "streamingUrls": {
             "Netflix": null,
             "Disney+": "disneyplus://search?q=La+emperatriz+divorciada",
+            "Prime Video": null,
+            "HBO Max": null,
+            "Apple TV+": null,
+            "Paramount+": null
+        }
+    },
+    {
+        "location": "TMDB",
+        "title": "El camino azul",
+        "author": "TMDB",
+        "url_img": "https://cdn.jsdelivr.net/gh/facuparedes/androidtvbackground@files/El_camino_azul.jpg",
+        "url_1080p": null,
+        "url_4k": null,
+        "url_1080p_hdr": null,
+        "url_4k_hdr": null,
+        "streamingUrls": {
+            "Netflix": "nflx://search?query=El+camino+azul",
+            "Disney+": null,
             "Prime Video": null,
             "HBO Max": null,
             "Apple TV+": null,
